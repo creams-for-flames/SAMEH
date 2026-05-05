@@ -1,0 +1,15 @@
+deploy_prod:
+  stage: deploy
+  image: tayeh/fedora-ssh-client
+  environment:
+    name: prod
+    url: https://esg.dreamsdevs.com/
+  script:
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - echo -e "Host *\n\tStrictHostKeyChecking no\n\n" > ~/.ssh/config
+    - eval $(ssh-agent -s)
+    - echo "$SSH_PRIVATE_KEY" | ssh-add -
+    - ssh -A root@159.223.20.67  "cd /var/www/html/esg && git checkout main && git pull origin main && cd .. && chown -R apache:apache esg/ && exit"
+  only:
+    - main
