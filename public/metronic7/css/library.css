@@ -1,0 +1,321 @@
+
+#library_upload{
+  position: relative;
+}
+
+#library_upload .m-checkbox{
+  position: absolute;
+  left: 5px;
+  bottom: 5px;
+  margin: 0;
+  /*color:#fff;*/
+  padding: 6px 26px 2px 10px;
+  /*background-color:#1ab394;*/
+  /*border-radius:4px;*/
+}
+
+#library_upload .m-checkbox span{
+  margin-top: 6px;
+}
+
+.folder-list li a{
+  color: #666666;
+  display: block;
+  padding: 5px 0;
+}
+
+.folder-list li{
+  border-bottom: 1px solid #e7eaec;
+  display: block;
+}
+
+.folder-list li i{
+  margin-right: 8px;
+  color: #3d4d5d;
+}
+
+.library .file .file-name{
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.library .folder-list li a.selected{
+  background-color: #f1f1f1;
+}
+
+.library .tag-list li a.selected{
+  background-color: #1c84c6;
+  color: #ffffff;
+  border: 1px solid #1a74ae;
+}
+
+.library .uploads .details .form-group .single-line{
+  background-color: #ffffff;
+  background-image: none;
+  border: 1px solid #e5e6e7;
+  border: none;
+  display: block;
+  padding: 6px 12px;
+  transition: border-color 0.15s ease-in-out 0s, box-shadow 0.15s ease-in-out 0s;
+  width: 100%;
+  font-size: 14px;
+}
+
+.library .uploads .details .form-group a.single-line{
+  word-wrap: break-word;
+  color: #1c84c6;
+}
+
+.library .edit-file{
+  display: none;
+  float: left;
+}
+
+.library .file:hover .edit-file{
+  display: block;
+}
+
+.library .file{
+  margin-right: 0;
+}
+
+.library .file .options{
+  position: absolute;
+  top: -10px;
+  right: 8px;
+  -webkit-transform: scale(0);
+  -moz-transform: scale(0);
+  -o-transform: scale(0);
+  -ms-transform: scale(0);
+  transform: scale(0);
+  -webkit-transform: scale(0,);
+  -ms-transform: scale(0,);
+  transform: scale(0,);
+  -webkit-opacity: 0;
+  -moz-opacity: 0;
+  opacity: 0;
+  filter: alpha(opacity=0);
+  -o-transform-origin: 50% 0%;
+  -ms-transform-origin: 50% 0%;
+  -webkit-transform-origin: 50% 0%;
+  -moz-transform-origin: 50% 0%;
+  transform-origin: 50% 0%;
+  -moz-transition: all 300ms ease-in-out;
+  -o-transition: all 300ms ease-in-out;
+  -webkit-transition: all 300ms ease-in-out;
+  transition: all 300ms ease-in-out;
+}
+
+.library .file .options a{
+  display: inline-block;
+  line-height: 1;
+  margin-left: 2px;
+  background: #737881;
+  color: #fff;
+  width: 24px;
+  height: 24px;
+  line-height: 24px;
+  -webkit-border-radius: 12px;
+  -webkit-background-clip: padding-box;
+  -moz-border-radius: 12px;
+  -moz-background-clip: padding;
+  border-radius: 12px;
+  background-clip: padding-box;
+  text-align: center;
+  -moz-box-shadow: 0 2px 5px rgba(0, 0, 0, .2);
+  -webkit-box-shadow: 0 2px 5px rgba(0, 0, 0, .2);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, .2);
+}
+
+.library .file .options a i{
+  font-size: 0.9rem !important;
+}
+
+.library .file .options a.delete{
+  background: #dd1f26;
+}
+
+.library .file .options a.preview{
+  background: #ff9800;
+}
+
+.library .file:hover .options{
+  -webkit-transform: scale(1);
+  -moz-transform: scale(1);
+  -o-transform: scale(1);
+  -ms-transform: scale(1);
+  transform: scale(1);
+  -webkit-transform: scale(1,);
+  -ms-transform: scale(1,);
+  transform: scale(1,);
+  -webkit-opacity: 1;
+  -moz-opacity: 1;
+  opacity: 1;
+  filter: alpha(opacity=100);
+}
+
+.library .file-name .desc{
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.library .file .icon i{
+  font-size: 70px;
+  color: #dadada;
+}
+
+.library .file .icon{
+  padding: 60px 10px;
+  text-align: center;
+  height: 147px;
+  overflow: hidden;
+}
+
+.library .file .icon, .file .image{
+  position: relative;
+}
+
+.library .file .icon:before, .file .image:before{
+  color: #1ab394;
+  font-size: 32px;
+  content: "\f058";
+  font-family: Font Awesome\ 5 Free;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  position: absolute;
+  top: 50%;
+  right: 50%;
+  opacity: 0;
+  -webkit-transform: translate(50%, 80%);
+  -moz-transform: translate(50%, 80%);
+  transform: translate(50%, 80%);
+}
+
+.library .file .icon img, .file .image img, .file .icon:before, .file .image:before{
+  -webkit-transition: all 0.2s;
+  -moz-transition: all 0.2s;
+  transition: all 0.2s;
+}
+
+.library .file.selected .icon:before, .file.selected .image:before{
+  -webkit-transform: translate(50%, -50%);
+  -moz-transform: translate(50%, -50%);
+  transform: translate(50%, -50%);
+  opacity: 1;
+  z-index: 999;
+}
+
+.library .file.selected .icon img, .file.selected .image img{
+  opacity: 0.4;
+}
+
+.library .file .file-name{
+  padding: 10px;
+  background-color: #f8f8f8;
+  border-top: 1px solid #e7eaec;
+}
+
+.library .file .file-name{
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.library .file{
+  border: 1px solid #e7eaec;
+  padding: 0;
+  background-color: #ffffff;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.library ul.notes li, ul.tag-list li{
+  list-style: none;
+}
+
+.library .tag-list li{
+  float: right;
+}
+
+.library .tag-list li a{
+  font-size: 10px;
+  background-color: #f3f3f4;
+  padding: 5px 12px;
+  color: inherit;
+  border: 1px solid #e7eaec;
+  margin-right: 5px;
+  margin-top: 5px;
+  display: block;
+}
+
+.library .tag-list li a{
+  margin-left: 5px;
+}
+
+.library .tag-list li a.selected{
+  background-color: #34bfa3;
+  color: #ffffff;
+  border: 1px solid #2daf95;
+}
+
+.ui-draggable-dragging .file-name, .ui-draggable-dragging .options{
+  display: none;
+}
+
+.droppable[data-type="main_img"]{
+  position: relative;
+}
+
+.droppable[data-type="main_img"] .dz-preview{
+  display: none !important;
+}
+
+.droppable[data-type="main_img"] .progress{
+  opacity: 1;
+  width: 70%;
+  position: absolute;
+  top: 50%;
+  right: 50%;
+  transform: translate(50%, -50%);
+  z-index: 999;
+  -moz-transition: all 0.4s ease-out; /* FF4+ */
+  -o-transition: all 0.4s ease-out; /* Opera 10.5+ */
+  -webkit-transition: all 0.4s ease-out; /* Saf3.2+, Chrome */
+  -ms-transition: all 0.4s ease-out; /* IE10? */
+  transition: all 0.4s ease-out;
+}
+
+.droppable[data-type="main_img"].dz-started .progress{
+  opacity: 1;
+}
+
+.droppable[data-type="main_img"] .img-thumbnail{
+  -moz-transition: all 0.4s ease-out; /* FF4+ */
+  -o-transition: all 0.4s ease-out; /* Opera 10.5+ */
+  -webkit-transition: all 0.4s ease-out; /* Saf3.2+, Chrome */
+  -ms-transition: all 0.4s ease-out; /* IE10? */
+  transition: all 0.4s ease-out;
+}
+
+.droppable[data-type="main_img"].dz-started .img-thumbnail{
+  opacity: 0.5;
+}
+#library_uploads .image img{
+  max-height: 160px;
+}
+
+@media (min-width: 992px){
+  #LibraryModal .modal-lg, .modal-xl{
+    max-width: 90%;
+  }
+
+}
+#LibraryModal .library{
+  padding-top: 0;
+}
+#library_uploads{
+  padding: 15px;
+}
